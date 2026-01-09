@@ -1,0 +1,7 @@
+{
+  "name": "Mihirna Banquet Hall - FINAL",
+  "description": "Premium Banquet Hall in Weliweriya, Sri Lanka. Elegant venue for weddings, birthday parties, corporate events, and family functions with luxurious amenities and accessibility.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
