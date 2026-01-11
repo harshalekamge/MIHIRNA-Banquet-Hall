@@ -5,10 +5,21 @@ import { Award, Target, Heart, ShieldCheck } from 'lucide-react';
 const About: React.FC = () => {
   return (
     <div className="fade-in bg-ivory">
-      {/* Header */}
-      <div className="bg-charcoal py-20 text-center px-4">
-        <h1 className="text-4xl md:text-5xl font-serif font-bold text-ivory mb-4">About Mihirna</h1>
-        <p className="text-gold uppercase tracking-widest font-semibold">Legacy of Celebration in Weliweriya</p>
+      {/* Header with Image Background - Synchronized Luxury Style */}
+      <div className="relative py-20 flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0">
+          <img 
+            src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&q=80&w=1600" 
+            alt="Mihirna Banquet Hall Interior" 
+            className="w-full h-full object-cover brightness-[0.35]"
+          />
+        </div>
+        <div className="relative z-10 text-center px-4">
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-ivory mb-4 drop-shadow-2xl">About Mihirna</h1>
+          <p className="inline-block bg-gradient-to-r from-[#BF953F] via-[#FCF6BA] to-[#B38728] bg-clip-text text-transparent uppercase tracking-[0.4em] font-black text-xs md:text-sm drop-shadow-lg">
+            Legacy of Celebration in Weliweriya
+          </p>
+        </div>
       </div>
 
       {/* Story Section */}

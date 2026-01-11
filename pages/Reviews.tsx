@@ -32,9 +32,21 @@ const Reviews: React.FC = () => {
 
   return (
     <div className="fade-in bg-ivory pb-20">
-      <div className="bg-charcoal py-20 text-center px-4">
-        <h1 className="text-4xl md:text-5xl font-serif font-bold text-ivory mb-4">Reviews & Testimonials</h1>
-        <p className="text-gold uppercase tracking-widest font-semibold">What Our Guests Say</p>
+      {/* Header with Image Background - Synchronized Luxury Style */}
+      <div className="relative py-20 flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0">
+          <img 
+            src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&q=80&w=1600" 
+            alt="Reviews & Testimonials Background" 
+            className="w-full h-full object-cover brightness-[0.35]"
+          />
+        </div>
+        <div className="relative z-10 text-center px-4">
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-ivory mb-4 drop-shadow-2xl">Reviews & Testimonials</h1>
+          <p className="inline-block bg-gradient-to-r from-[#BF953F] via-[#FCF6BA] to-[#B38728] bg-clip-text text-transparent uppercase tracking-[0.4em] font-black text-xs md:text-sm drop-shadow-lg">
+            What Our Guests Say
+          </p>
+        </div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">

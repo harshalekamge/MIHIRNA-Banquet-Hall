@@ -10,33 +10,32 @@ const Home: React.FC = () => {
       <section className="relative h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="https://plus.unsplash.com/premium_photo-1674027290746-a54ed7de32b5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8d2VkZGluZyUyMGhhbGx8ZW58MHx8MHx8fDA%3D" 
+            src="https://plus.unsplash.com/premium_photo-1674027290746-a54ed7de32b5?w=1600&auto=format&fit=crop&q=80" 
             alt="Mihirna Banquet Hall Grand Wedding Decor" 
-            className="w-full h-full object-cover brightness-50"
+            className="w-full h-full object-cover brightness-[0.4]"
           />
         </div>
-        <div className="relative z-10 text-center px-4 max-w-4xl">
-          <h4 className="text-gold font-semibold uppercase tracking-widest mb-4 drop-shadow-lg">Where Memories Begin</h4>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif text-ivory font-bold mb-6 leading-tight drop-shadow-md">
-            The Ultimate Venue For Your <span className="text-gold">Grand Celebration</span>
+        {/* Adjusted padding top (pt-12 md:pt-24) to increase space from navbar */}
+        <div className="relative z-10 text-center px-4 max-w-5xl pt-12 md:pt-24">
+          {/* Arrogant Luxury Tagline */}
+          <h4 className="inline-block bg-gradient-to-r from-[#BF953F] via-[#FCF6BA] to-[#B38728] bg-clip-text text-transparent font-black uppercase tracking-[0.6em] md:tracking-[0.8em] mb-10 drop-shadow-[0_4px_15px_rgba(191,149,63,0.5)] text-sm md:text-xl">
+            Where Memories Begin
+          </h4>
+          
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif text-ivory font-bold mb-10 leading-tight drop-shadow-2xl">
+            The Ultimate Venue For Your <span className="bg-gradient-to-r from-[#BF953F] via-[#FCF6BA] to-[#B38728] bg-clip-text text-transparent italic font-medium">Grand Celebration</span>
           </h1>
-          <p className="text-lg md:text-xl text-ivory/90 mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+          
+          <p className="text-lg md:text-2xl text-ivory/80 mb-14 md:mb-20 max-w-3xl mx-auto font-light leading-relaxed tracking-wider">
             From elegant weddings to professional corporate events, Mihirna Banquet Hall in Weliweriya provides the perfect backdrop for life's most precious moments.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/contact" className="w-full sm:w-auto bg-gold hover:bg-goldDark text-white px-8 py-4 rounded-full font-bold transition-all transform hover:scale-105 shadow-xl flex items-center justify-center gap-2">
-              <Calendar size={20} />
-              Book Your Date
-            </Link>
-            <a href="tel:0337212062" className="w-full sm:w-auto bg-ivory/10 hover:bg-ivory/20 backdrop-blur-md border border-ivory/30 text-ivory px-8 py-4 rounded-full font-bold transition-all flex items-center justify-center gap-2">
-              <Phone size={20} />
-              Call Us Now
-            </a>
-          </div>
         </div>
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce hidden md:block">
-           <div className="w-1 h-12 rounded-full bg-ivory/30 flex justify-center">
-             <div className="w-1 h-4 bg-gold rounded-full"></div>
+        
+        {/* Luxury Scroll Indicator */}
+        <div className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 opacity-40">
+           <span className="text-[10px] uppercase tracking-[0.5em] text-ivory font-bold">Discover</span>
+           <div className="w-[1px] h-20 bg-gradient-to-b from-ivory/0 via-ivory to-gold flex justify-center overflow-hidden">
+             <div className="w-full h-8 bg-gold animate-[scroll_2s_infinite]"></div>
            </div>
         </div>
       </section>
@@ -77,7 +76,7 @@ const Home: React.FC = () => {
             <div className="w-full md:w-1/2">
               <div className="relative">
                 <img 
-                  src="https://plus.unsplash.com/premium_photo-1673626578328-d72e1e75202b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fHdlZGRpbmclMjBoYWxsfGVufDB8fDB8fHww" 
+                  src="https://plus.unsplash.com/premium_photo-1673626578328-d72e1e75202b?w=1200&auto=format&fit=crop&q=80" 
                   alt="Elegant Banquet Service Table Setup" 
                   className="rounded-2xl shadow-2xl relative z-10 object-cover w-full h-[400px]"
                 />
@@ -130,6 +129,13 @@ const Home: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <style>{`
+        @keyframes scroll {
+          0% { transform: translateY(-100%); }
+          100% { transform: translateY(200%); }
+        }
+      `}</style>
     </div>
   );
 };

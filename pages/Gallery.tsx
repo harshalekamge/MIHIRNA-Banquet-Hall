@@ -8,53 +8,16 @@ const Gallery: React.FC = () => {
       category: 'Weddings',
       title: 'Grand Ballroom Setup'
     },
-/*    { 
-      src: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1200', 
-      category: 'Decorations',
-      title: 'Floral Archway'
-    }, 
-    { 
-      src: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=1200', 
-      category: 'Interior',
-      title: 'Modern Hall Architecture'
-    },
-    { 
-      src: 'https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&q=80&w=1200', 
-      category: 'Seating',
-      title: 'Elegant Round Table Setup'
-    },
-    { 
-      src: 'https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&q=80&w=1200', 
-      category: 'Decorations',
-      title: 'Ceiling Drapery'
-    },
-    { 
-      src: 'https://images.unsplash.com/photo-1522413416423-424e073809e6?auto=format&fit=crop&q=80&w=1200', 
-      category: 'Catering',
-      title: 'Traditional Delicacies'
-    },
-      { 
-      src: 'https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&q=80&w=1200', 
-      category: 'Corporate',
-      title: 'Gala Dinner Evening'
-    },
-    
-    
-    
-    
-    */
     { 
       src: 'https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=1200', 
       category: 'Catering',
       title: 'Gourmet Buffet'
     },
- 
     { 
       src: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=1200', 
       category: 'Corporate',
       title: 'Professional Seminar Layout'
     },
-
     { 
       src: 'https://images.unsplash.com/photo-1544161515-4ad6ce6ec89d?auto=format&fit=crop&q=80&w=1200', 
       category: 'Seating',
@@ -70,7 +33,6 @@ const Gallery: React.FC = () => {
       category: 'Decorations',
       title: 'Luxury Centerpieces'
     },
-
   ];
 
   const categories = ['All', 'Weddings', 'Decorations', 'Catering', 'Seating', 'Interior', 'Corporate'];
@@ -82,10 +44,21 @@ const Gallery: React.FC = () => {
 
   return (
     <div className="fade-in bg-ivory pb-20">
-      <div className="bg-charcoal py-24 text-center px-4">
-        <h1 className="text-4xl md:text-6xl font-serif font-bold text-ivory mb-4 tracking-tight">Venue Gallery</h1>
-        <div className="w-24 h-1 bg-gold mx-auto mb-6"></div>
-        <p className="text-gold uppercase tracking-[0.3em] text-xs font-bold">Capturing Excellence at Mihirna</p>
+      {/* Header with Image Background - Synchronized Luxury Style */}
+      <div className="relative py-20 flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0">
+          <img 
+            src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=1600" 
+            alt="Venue Gallery Background" 
+            className="w-full h-full object-cover brightness-[0.35]"
+          />
+        </div>
+        <div className="relative z-10 text-center px-4">
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-ivory mb-4 drop-shadow-2xl">Venue Gallery</h1>
+          <p className="inline-block bg-gradient-to-r from-[#BF953F] via-[#FCF6BA] to-[#B38728] bg-clip-text text-transparent uppercase tracking-[0.4em] font-black text-xs md:text-sm drop-shadow-lg">
+            Capturing Excellence at Mihirna
+          </p>
+        </div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
