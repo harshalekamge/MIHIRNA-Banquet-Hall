@@ -9,7 +9,7 @@ const About: React.FC = () => {
       <div className="relative py-20 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&q=80&w=1600" 
+            src="https://images.unsplash.com/photo-1551468307-8c1e3c78013c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHdlZGRpbmclMjBiYWNrZ3JvdW5kfGVufDB8fDB8fHww" 
             alt="Mihirna Banquet Hall Interior" 
             className="w-full h-full object-cover brightness-[0.35]"
           />

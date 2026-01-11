@@ -36,7 +36,7 @@ const ServicesPage: React.FC = () => {
       <div className="relative py-20 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1600" 
+            src="https://plus.unsplash.com/premium_photo-1674235768716-7b9469782103?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzN8fHdlZGRpbmclMjBiYWNrZ3JvdW5kfGVufDB8fDB8fHww" 
             alt="Our Services Background" 
             className="w-full h-full object-cover brightness-[0.35]"
           />

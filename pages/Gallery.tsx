@@ -19,7 +19,7 @@ const Gallery: React.FC = () => {
       title: 'Professional Seminar Layout'
     },
     { 
-      src: 'https://images.unsplash.com/photo-1544161515-4ad6ce6ec89d?auto=format&fit=crop&q=80&w=1200', 
+      src: 'https://images.unsplash.com/photo-1559982240-f760db87b822?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8c2VhdGluZyUyMHdlZGRpbmd8ZW58MHx8MHx8fDA%3D', 
       category: 'Seating',
       title: 'Theatre Style Seating'
     },
@@ -48,7 +48,7 @@ const Gallery: React.FC = () => {
       <div className="relative py-20 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=1600" 
+            src="https://images.unsplash.com/photo-1485700281629-290c5a704409?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDR8fHdlZGRpbmclMjBiYWNrZ3JvdW5kfGVufDB8fDB8fHww" 
             alt="Venue Gallery Background" 
             className="w-full h-full object-cover brightness-[0.35]"
           />

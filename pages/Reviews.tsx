@@ -36,7 +36,7 @@ const Reviews: React.FC = () => {
       <div className="relative py-20 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&q=80&w=1600" 
+            src="https://images.unsplash.com/photo-1705738639930-1790bc8255b9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzF8fHdlZGRpbmclMjBiYWNrZ3JvdW5kfGVufDB8fDB8fHww" 
             alt="Reviews & Testimonials Background" 
             className="w-full h-full object-cover brightness-[0.35]"
           />

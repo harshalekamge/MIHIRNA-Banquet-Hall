@@ -18,7 +18,7 @@ const Contact: React.FC = () => {
       <div className="relative py-20 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=1600" 
+            src="https://media.istockphoto.com/id/1431105642/photo/pair-of-golden-wedding-rings-on-white-textile-background-with-copy-space-engagement-ring-with.webp?a=1&b=1&s=612x612&w=0&k=20&c=FOlbjN261LtuJG6b0J3wUUHuNi0JGlfvtjErpprI1pI=" 
             alt="Contact Us Background" 
             className="w-full h-full object-cover brightness-[0.35]"
           />
