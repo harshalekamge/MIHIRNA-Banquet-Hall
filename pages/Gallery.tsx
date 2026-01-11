@@ -8,16 +8,11 @@ const Gallery: React.FC = () => {
       category: 'Weddings',
       title: 'Grand Ballroom Setup'
     },
-    { 
+/*    { 
       src: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1200', 
       category: 'Decorations',
       title: 'Floral Archway'
-    },
-    { 
-      src: 'https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=1200', 
-      category: 'Catering',
-      title: 'Gourmet Buffet'
-    },
+    }, 
     { 
       src: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=1200', 
       category: 'Interior',
@@ -29,11 +24,6 @@ const Gallery: React.FC = () => {
       title: 'Elegant Round Table Setup'
     },
     { 
-      src: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=1200', 
-      category: 'Corporate',
-      title: 'Professional Seminar Layout'
-    },
-    { 
       src: 'https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&q=80&w=1200', 
       category: 'Decorations',
       title: 'Ceiling Drapery'
@@ -43,6 +33,28 @@ const Gallery: React.FC = () => {
       category: 'Catering',
       title: 'Traditional Delicacies'
     },
+      { 
+      src: 'https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&q=80&w=1200', 
+      category: 'Corporate',
+      title: 'Gala Dinner Evening'
+    },
+    
+    
+    
+    
+    */
+    { 
+      src: 'https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=1200', 
+      category: 'Catering',
+      title: 'Gourmet Buffet'
+    },
+ 
+    { 
+      src: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=1200', 
+      category: 'Corporate',
+      title: 'Professional Seminar Layout'
+    },
+
     { 
       src: 'https://images.unsplash.com/photo-1544161515-4ad6ce6ec89d?auto=format&fit=crop&q=80&w=1200', 
       category: 'Seating',
@@ -58,11 +70,7 @@ const Gallery: React.FC = () => {
       category: 'Decorations',
       title: 'Luxury Centerpieces'
     },
-    { 
-      src: 'https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&q=80&w=1200', 
-      category: 'Corporate',
-      title: 'Gala Dinner Evening'
-    },
+
   ];
 
   const categories = ['All', 'Weddings', 'Decorations', 'Catering', 'Seating', 'Interior', 'Corporate'];

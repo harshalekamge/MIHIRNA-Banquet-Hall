@@ -10,7 +10,7 @@ const Home: React.FC = () => {
       <section className="relative h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&q=80&w=1600" 
+            src="https://plus.unsplash.com/premium_photo-1674027290746-a54ed7de32b5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8d2VkZGluZyUyMGhhbGx8ZW58MHx8MHx8fDA%3D" 
             alt="Mihirna Banquet Hall Grand Wedding Decor" 
             className="w-full h-full object-cover brightness-50"
           />
@@ -77,7 +77,7 @@ const Home: React.FC = () => {
             <div className="w-full md:w-1/2">
               <div className="relative">
                 <img 
-                  src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=1200" 
+                  src="https://plus.unsplash.com/premium_photo-1673626578328-d72e1e75202b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fHdlZGRpbmclMjBoYWxsfGVufDB8fDB8fHww" 
                   alt="Elegant Banquet Service Table Setup" 
                   className="rounded-2xl shadow-2xl relative z-10 object-cover w-full h-[400px]"
                 />

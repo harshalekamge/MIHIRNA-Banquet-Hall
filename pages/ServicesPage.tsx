@@ -8,13 +8,13 @@ const ServicesPage: React.FC = () => {
       title: "Elegant Weddings",
       description: "From traditional Poruwa ceremonies to modern receptions, we provide a grand stage for your love story. Our hall features exquisite lighting and sound systems to set the perfect mood.",
       icon: <Heart className="text-gold" />,
-      image: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1200"
+      image: "https://images.unsplash.com/photo-1689181273522-200c36e8c864?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     },
     {
       title: "Birthday Parties",
       description: "Known as one of the best kid-friendly venues in Weliweriya, we offer ample space for decorations, magic shows, and entertainment. Perfect for creating childhood memories.",
       icon: <Cake className="text-gold" />,
-      image: "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&q=80&w=1200"
+      image: "https://plus.unsplash.com/premium_photo-1691688119244-95c38cd4172d?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     },
     {
       title: "Corporate Functions",
